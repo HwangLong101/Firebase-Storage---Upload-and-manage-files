@@ -1,0 +1,40 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "avatar-53c42",
+          "appId": "1:925637674229:android:f328ac0a5734853925b1bc",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "avatar-53c42",
+          "configurations": {
+            "android": "1:925637674229:android:f328ac0a5734853925b1bc",
+            "ios": "1:925637674229:ios:364926b073462ca625b1bc",
+            "macos": "1:925637674229:ios:364926b073462ca625b1bc",
+            "web": "1:925637674229:web:07d3f95914a2ec9c25b1bc",
+            "windows": "1:925637674229:web:cc6b926b2107eec525b1bc"
+          }
+        }
+      }
+    }
+  },
+  "emulators": {
+    "firestore": {
+      "port": 8080
+    },
+    "storage": {
+      "port": 9199
+    },
+    "ui": {
+      "enabled": true
+    },
+    "singleProjectMode": true
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}
